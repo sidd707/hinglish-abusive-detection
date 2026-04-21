@@ -1,0 +1,19 @@
+# Profane Words Lexicon - Sample Format
+# ======================================
+#
+# This is a PLACEHOLDER file documenting the expected format.
+# The actual lexicon is NOT distributed with this repository.
+#
+# FORMAT:
+# - One entry per line
+# - UTF-8 encoding
+# - Columns: word_variant,script_variant,english_meaning
+# - Example structure (using placeholder tokens):
+#   <word>,<devanagari>,<meaning>
+#
+# TO REPRODUCE RESULTS:
+# 1. Create your own lexicon following this format
+# 2. Save as: Dataset/Profane words.txt
+# 3. Ensure UTF-8 encoding
+#
+# See README.md for full instructions.
